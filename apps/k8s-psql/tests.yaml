@@ -1,0 +1,26 @@
+---
+schemaVersion: "2.0.0"
+fileExistenceTests:
+  - name: kubectl
+    path: /usr/local/bin/kubectl
+    shouldExist: true
+  - name: gh
+    path: /usr/local/bin/gh
+    shouldExist: true
+commandTests:
+  - name: psql
+    command: psql
+    args: ["--version"]
+    exitCode: 0
+  - name: jq
+    command: jq
+    args: ["--version"]
+    exitCode: 0
+  - name: gh
+    command: gh
+    args: ["--version"]
+    exitCode: 0
+  - name: kubectl
+    command: kubectl
+    args: ["version", "--client"]
+    exitCode: 0
